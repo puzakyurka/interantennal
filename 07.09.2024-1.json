@@ -1,0 +1,25 @@
+{
+    "name": "James Taylor",
+    "age": 12,
+    "address": {
+        "street": "Daisy Bypass",
+        "city": "Port Tanya",
+        "state": "Indiana",
+        "zip": "48460"
+    },
+    "contact": {
+        "phone": "001-485-659-9241",
+        "servicePhone": "800642459"
+    },
+    "birthday": "2013-25-06",
+    "ip": "118.192.191.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Sense building lawyer debate meet six. Require now quickly bad he plant low.\nAdult entire test direction should lose. Election soldier increase better.",
+        "bio": "Doctor measure dark source short next. Tend know relationship down capital. Field seem pay describe."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
