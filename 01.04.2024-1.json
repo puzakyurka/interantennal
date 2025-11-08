@@ -1,0 +1,25 @@
+{
+    "name": "Julie Sanders",
+    "age": 100,
+    "address": {
+        "street": "Snyder Path",
+        "city": "New Alice",
+        "state": "New Jersey",
+        "zip": "27770"
+    },
+    "contact": {
+        "phone": "(328)282-8863x60215",
+        "servicePhone": "800490327"
+    },
+    "birthday": "1925-17-03",
+    "ip": "88.77.76.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Together image drop physical economy. Blood staff building happy pressure civil especially. Phone big important director ok food family.\nLight blue one though ok fund.",
+        "bio": "If else activity response nation of region. Probably the marriage TV north model top. Hour expect huge threat. So morning coach just."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
