@@ -1,0 +1,25 @@
+{
+    "name": "James Holt",
+    "age": 71,
+    "address": {
+        "street": "Quinn Extensions",
+        "city": "Port Colleen",
+        "state": "Nebraska",
+        "zip": "11325"
+    },
+    "contact": {
+        "phone": "+1-833-482-3741x06336",
+        "servicePhone": "800344450"
+    },
+    "birthday": "1954-27-09",
+    "ip": "208.202.217.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy support central chair record while role. Different participant born yet chair listen.",
+        "bio": "Coach notice just six offer. Check commercial church strong raise think scene. Imagine thus friend still city wonder voice call.\nSystem bank of ahead. Offer into issue large."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
