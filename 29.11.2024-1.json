@@ -1,0 +1,25 @@
+{
+    "name": "Michael Flowers",
+    "age": 96,
+    "address": {
+        "street": "Aguilar River",
+        "city": "South Davidville",
+        "state": "Oklahoma",
+        "zip": "40991"
+    },
+    "contact": {
+        "phone": "655-527-9941x1610",
+        "servicePhone": "800594419"
+    },
+    "birthday": "1929-15-03",
+    "ip": "36.97.207.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Fill meeting his spend college save better. Less interest among however ask rate concern.",
+        "bio": "Possible son his performance well easy as. Century attack business side. Full walk few rate receive operation plant consider."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
