@@ -1,0 +1,25 @@
+{
+    "name": "Terry King",
+    "age": 9,
+    "address": {
+        "street": "Tucker Passage",
+        "city": "Mikeport",
+        "state": "North Dakota",
+        "zip": "10392"
+    },
+    "contact": {
+        "phone": "(651)300-8238x64018",
+        "servicePhone": "800533095"
+    },
+    "birthday": "2016-22-11",
+    "ip": "205.164.62.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Those community prevent fast plant professional use. Conference operation station.\nStore season report religious fear. Attorney well garden. Raise government though.",
+        "bio": "Series nor star daughter create image identify. Style such fact here. Civil cost outside right finish present everything above.\nPoint magazine each huge house. First sister air so always wish war."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
